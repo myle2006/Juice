@@ -1,0 +1,77 @@
+
+/* Reset CSS để xóa khoảng trắng thừa của trình duyệt */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Container dùng để giới hạn chiều rộng nội dung chữ (nếu cần) */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+nav{
+    background-color: rgb(233, 208, 212);
+}
+
+/* 1. Header trên cùng */
+.logo {
+    background-color: #cac71d; /* Màu đỏ như ảnh */
+    color: rgb(139, 9, 9);
+    padding: 10px 0;
+    font-weight: bold;
+    font-size: 14px;
+    border-bottom: 1px white;
+}
+
+/* 2. Phần Banner Full Trang với Ảnh nền */
+.main-banner {
+    
+    background-image: url('../images/bg_beach');
+    
+    background-size: cover;       /* Phủ kín toàn bộ */
+    background-position: center;  /* Canh giữa ảnh */
+    background-repeat: no-repeat;
+    height: 400px;                /* Độ cao của banner, có thể chỉnh thành 100vh nếu muốn full màn hình */
+    
+    display: flex;                /* Căn giữa chữ bên trong */
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.banner-content h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+/* 3. Phần nội dung About Us */
+.content-section {
+    padding: 60px 0;
+    background-color: white;
+}
+
+.content-section h2 {
+    color: #777;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+/* 4. Footer */
+.footer {
+    background-color: #df88a9;
+    color: rgb(153, 13, 13);
+    text-align: center;
+    padding: 15px 0;
+    font-size: 14px;
+}
